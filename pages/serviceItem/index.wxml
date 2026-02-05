@@ -1,0 +1,55 @@
+<view class="page">
+
+<!-- 标题 -->
+<view class="header">
+  <view class="title">服务项目</view>
+  <view class="subtitle">多种搬家方案，满足不同需求</view>
+</view>
+
+<!-- 服务列表 -->
+<view class="list">
+
+  <view class="card service-card">
+    <van-icon name="home-o" size="36" />
+    <view class="content">
+      <view class="name">居民搬家</view>
+      <view class="desc">专业团队 · 安全高效</view>
+      <view class="tag">适合租房 / 家庭搬迁</view>
+    </view>
+  </view>
+
+  <view class="card service-card">
+    <van-icon name="shop-o" size="36" />
+    <view class="content">
+      <view class="name">办公搬迁</view>
+      <view class="desc">设备保护 · 准时送达</view>
+      <view class="tag">公司 / 写字楼 / 门店</view>
+    </view>
+  </view>
+
+  <view class="card service-card">
+    <van-icon name="logistics" size="36" />
+    <view class="content">
+      <view class="name">长途搬家</view>
+      <view class="desc">跨城服务 · 全程保障</view>
+      <view class="tag">异地工作 / 回老家</view>
+    </view>
+  </view>
+
+  <view class="card service-card">
+    <van-icon name="shield-o" size="36" />
+    <view class="content">
+      <view class="name">贵重物品</view>
+      <view class="desc">专人看护 · 保险齐全</view>
+      <view class="tag">钢琴 / 设备 / 收藏品</view>
+    </view>
+  </view>
+
+</view>
+
+<!-- 底部提示 -->
+<view class="footer">
+  <text>具体价格将在预约时根据实际情况计算</text>
+</view>
+
+</view>

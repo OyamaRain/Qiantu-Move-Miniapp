@@ -1,0 +1,70 @@
+.page {
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.header {
+  padding: 24px 20px 12px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #8a8a8a;
+}
+
+/* 列表 */
+.list {
+  padding: 0 16px;
+}
+
+/* 卡片统一规范 */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* 单个服务卡片 */
+.service-card {
+  display: flex;
+  align-items: center;
+  padding: 18px 16px;
+  margin-bottom: 14px;
+}
+
+.content {
+  margin-left: 16px;
+  flex: 1;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.desc {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+.tag {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #999;
+}
+
+/* 底部说明 */
+.footer {
+  padding: 24px 16px;
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+}

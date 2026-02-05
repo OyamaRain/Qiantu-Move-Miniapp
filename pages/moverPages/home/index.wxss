@@ -1,0 +1,200 @@
+.page {
+  min-height: 100vh;
+  background: #f5f6f7;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+
+/* 顶部 */
+.header {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.subtitle {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.status-badge {
+  background: #e6f4ff;
+  color: #1677ff;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  font-size: 24rpx;
+}
+
+/* 快捷统计 */
+.grid {
+  display: flex;
+  gap: 24rpx;
+  margin-bottom: 40rpx;
+}
+
+.grid-item {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 40rpx 0;
+  text-align: center;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.grid-item
+
+.num {
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #1677ff;
+}
+
+.label {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.text {
+  margin-top: 12rpx;
+  font-size: 30rpx;
+  color: #666;
+}
+
+/* 卡片通用 */
+.card {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+}
+
+
+.income-item {
+  flex: 1;
+  text-align: center;
+}
+
+.money {
+  font-size: 40rpx;
+  font-weight: bold;
+}
+
+.desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #999;
+}
+
+
+/* 菜单 */
+.menu-card {
+  padding: 0;
+}
+
+.menu-item {
+  padding: 32rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 28rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.arrow {
+  color: #ccc;
+}
+
+.menu-item.danger {
+  color: #ff4d4f;
+  justify-content: center;
+}
+
+.weather-card {
+  display: flex;
+  align-items: center;
+  /* 柔和的蓝色渐变：从浅蓝到深蓝 */
+  background: linear-gradient(135deg,  #B0D2ED 00%,#4590ED 100%);
+  padding: 60rpx;
+  border-radius: 20rpx;
+  margin-bottom: 40rpx;
+  /* 调整阴影颜色，让它带有淡淡的蓝色调，更融合 */
+  box-shadow: 0 10rpx 40rpx rgba(79, 172, 254, 0.3);
+  position: relative;
+  overflow: hidden; /* 确保渐变不会超出圆角 */
+}
+
+
+.w-content {
+  flex: 1;
+}
+
+.w-main-text {
+  display: flex;
+  justify-content: center;
+  font-size: 35rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8rpx;
+}
+
+.w-sub-text {
+  display: flex;
+  justify-content: center;
+  font-size: 24rpx;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.divider {
+  margin: 0 12rpx;
+  color: #eee;
+}
+
+/* 状态标签设计 */
+.status-badge {
+  position: absolute;
+  top: 30rpx;
+  right: 30rpx;
+  display: flex;
+  align-items: center;
+  font-size: 22rpx;
+  color: #52c41a; /* 绿色表示正常 */
+  background: #f6ffed;
+  padding: 6rpx 16rpx;
+  border-radius: 40rpx;
+  border: 1px solid #b7eb8f;
+}
+
+.dot {
+  width: 10rpx;
+  height: 10rpx;
+  background: #52c41a;
+  border-radius: 50%;
+  margin-right: 8rpx;
+  /* 简单的呼吸灯效果，让页面看起来是“活”的 */
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+

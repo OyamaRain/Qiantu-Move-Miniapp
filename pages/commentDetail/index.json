@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "评价详情",
+  "usingComponents": {
+    "van-rate": "@vant/weapp/rate"
+  }
+}

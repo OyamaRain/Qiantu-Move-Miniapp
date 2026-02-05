@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "van-tag": "@vant/weapp/tag/index", 
+    "van-icon": "@vant/weapp/icon/index"
+  },
+  "navigationBarTitleText": "迁途搬家师傅专用端"
+}

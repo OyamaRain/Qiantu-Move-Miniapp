@@ -1,0 +1,8 @@
+<!-- 金额 -->
+<view class="card section price-card">
+  <view class="price-title">预估金额</view>
+  <view class="price">
+    <text class="unit">¥</text>
+    <text class="num">299</text>
+  </view>
+</view>

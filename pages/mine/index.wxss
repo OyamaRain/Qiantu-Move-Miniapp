@@ -1,0 +1,51 @@
+page {
+  background-color: #F9FAFB; 
+  min-height: 100vh;    
+  overflow: hidden;    
+}
+
+.user-card {
+/* 1. 间距：上下 30rpx，左右 30rpx */
+margin: 30rpx; 
+  
+/* 2. 内边距：内容距离卡片边框的距离 */
+padding: 40rpx; 
+
+/* 3. 圆角 */
+border-radius: 20rpx; 
+
+/* 4. 背景色（必须设置背景色，否则看不出圆角效果） */
+background-color: #ffffff; 
+
+/* 5. 布局：让头像和文字水平排列 */
+display: flex;
+align-items: center;
+
+/* 可选：加一点阴影让卡片更有质感 */
+box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-right: 16px;
+  background-color: #f2f3f5;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.nickname {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.apply{
+  display: flex;
+  justify-content: center;
+  margin-top: 130rpx;
+}

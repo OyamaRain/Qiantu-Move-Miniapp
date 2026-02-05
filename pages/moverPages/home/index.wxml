@@ -1,0 +1,60 @@
+<view class="page">
+
+  <!-- 顶部 -->
+  <view class="header">
+    <view class="header-left">
+      <view class="title">工作台</view>
+      <view class="subtitle">欢迎回来，今天也要加油 💪</view>
+    </view>
+    <van-tag type="primary">已认证</van-tag>
+  </view>
+
+  <view class="weather-card">
+    <view class="w-content">
+      <view class="w-main-text">今日有雨，搬运注意家具防水</view>
+      <view class="w-sub-text">
+        <text>阴转小雨</text>
+        <text class="divider">|</text>
+        <text>气温 15°C</text>
+        <text class="divider">|</text>
+        <text>湿度 80%</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 快捷统计 -->
+  <view class="grid">
+    <view class="grid-item">
+      <view class="num">{{toBeResponse}}</view>
+      <view class="label">待接订单</view>
+    </view>
+    <view class="grid-item">
+      <view class="num">{{ongoing}}</view>
+      <view class="label">进行中</view>
+    </view>
+  </view>
+
+
+
+  <!-- 功能 -->
+  <view class="grid">
+    <view class="grid-item" bindtap="goComment">
+      <van-icon name="comment-o" />
+      <view class="text">历史评价</view>
+    </view>
+    <view class="grid-item" bindtap="goMine">
+      <van-icon name="contact-o" />
+      <view class="text">个人信息</view>
+    </view>
+  </view>
+
+  <view class="grid">
+    <view class="grid-item" bindtap="goOrders">
+      <view class="text">
+        <van-icon name="orders-o" />
+      我的订单</view>
+    </view>
+  </view>
+
+
+</view>

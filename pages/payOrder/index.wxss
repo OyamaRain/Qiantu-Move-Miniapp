@@ -1,0 +1,23 @@
+/* 金额 */
+.price-card {
+  text-align: center;
+}
+
+.price-title {
+  color: #666;
+  font-size: 14px;
+}
+
+.price {
+  margin: 12px 0;
+  color: #111;
+}
+
+.price .unit {
+  font-size: 18px;
+}
+
+.price .num {
+  font-size: 36px;
+  font-weight: 700;
+}

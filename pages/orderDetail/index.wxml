@@ -1,0 +1,61 @@
+<view class="detail-container">
+  <view class="header-card status-{{orderInfo.statusValue}}">
+    <view class="status-title">{{orderInfo.status}}</view>
+    <view class="order-no">订单号：{{orderInfo.orderNo}}</view>
+  </view>
+
+  <van-cell-group inset class="card-group">
+    <van-cell title="预约时间" value="{{orderInfo.appointmentTime}}" border="{{ false }}" />
+    <van-cell title="服务内容" value="{{orderInfo.serviceItemName}}" />
+    <van-cell title="搬家类型" value="{{orderInfo.moveType === 'city' ? '同城' : '跨城'}}" />
+  </van-cell-group>
+
+  <view class="address-card card">
+    <view class="address-item">
+      <view class="dot start">起</view>
+      <view class="address-name">{{orderInfo.startAddressName}}</view>
+    </view>
+    <view class="address-item">
+      <view class="dot end">终</view>
+      <view class="address-name">{{orderInfo.endAddressName}}</view>
+    </view>
+  </view>
+
+  <van-cell-group inset class="card-group">
+    <van-cell title="订单总额" value="￥{{orderInfo.totalAmount}}" value-class="price-red" border="{{ false }}" />
+    <van-cell title="下单时间" value="{{orderInfo.createTime}}" border="{{ false }}" />
+  </van-cell-group>
+
+  <van-cell-group inset class="card-group" wx:if="{{orderInfo.moverName}}">
+    <van-cell title="搬家师傅" value="{{orderInfo.moverName}}" border="{{ false }}" />
+    <van-cell title="联系电话" value="{{orderInfo.moverPhone}}" border="{{ false }}" />
+  </van-cell-group>
+
+  <view class="footer-action" wx:if="{{orderInfo.orderNo}}">
+    
+    <block wx:if="{{orderInfo.statusValue == 0}}">
+      <van-button round plain size="large" bindtap="handleCancel">取消订单</van-button>
+      <van-button round type="info" size="large" custom-class="btn-ml" bindtap="handlePay">立即支付</van-button>
+    </block>
+
+    <block wx:if="{{orderInfo.statusValue >= 1 && orderInfo.statusValue <= 2}}">
+      <van-button round plain type="danger" size="large" custom-class="btn-ml" bindtap="handleCancel">申请退款</van-button>
+    </block>
+
+    <block wx:if="{{orderInfo.statusValue == 3}}">
+      <van-button round type="info" size="large" bindtap="handleContact" data-phone="{{orderInfo.masterPhone}}"
+        data-name="{{orderInfo.masterName}}">
+        联系师傅
+      </van-button>
+    </block>
+
+    <block wx:if="{{orderInfo.statusValue == 4}}">
+      <van-button wx:if="{{orderInfo.isCommented == 1}}" round plain size="large" bindtap="goCommentDetail">查看评价</van-button>
+      <van-button wx:if="{{orderInfo.isCommented == 0}}" round type="info" size="large" custom-class="btn-ml" bindtap="handleComment">去评价</van-button>
+    </block>
+
+    <block wx:if="{{orderInfo.statusValue == 5}}">
+      <van-button round type="info" size="large" bindtap="handleAgain">重新预约</van-button>
+    </block>
+  </view>
+</view>

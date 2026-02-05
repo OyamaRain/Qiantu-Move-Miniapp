@@ -1,0 +1,24 @@
+<view class="page">
+  <block wx:if="{{commentList.length === 0}}">
+    <view class="empty">
+      <text>暂无评价记录</text>
+    </view>
+  </block>
+
+  <block wx:for="{{commentList}}" wx:key="id"> <view class="comment-card" bindtap="goToDetail" data-id="{{item.orderId}}">
+    <view class="card-header">
+      <text class="order-no">订单号：{{item.orderNo}}</text>
+    </view>
+
+    <view class="content">
+      {{item.orderContent || '该用户未填写文字评价'}}
+    </view>
+
+    <view class="card-footer">
+      <view class="rate-box">
+        <van-rate value="{{item.orderScore}}" readonly size="16" gutter="2px" />
+      </view>
+      <view class="time">{{item.createTime}}</view>
+    </view>
+  </view> </block>
+</view>

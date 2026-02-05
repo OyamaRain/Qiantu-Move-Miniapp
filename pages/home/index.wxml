@@ -1,0 +1,107 @@
+<view class="container">
+  <!-- 顶部区域 -->
+  <view class="header">
+    <view class="header-content">
+      <view class="title">迁途搬家</view>
+      <view class="subtitle">专业 · 高效 · 安心</view>
+    </view>
+    <view class="header-decoration"></view>
+  </view>
+
+  <!-- 数据统计卡片 -->
+  <view class="stats-section">
+    <view class="stat-card">
+      <view class="stat-icon">
+        <van-icon name="friends-o" size="24" color="#1677FF" />
+      </view>
+      <view class="stat-num">500+</view>
+      <view class="stat-label">专业师傅</view>
+    </view>
+    
+    <view class="stat-card">
+      <view class="stat-icon">
+        <van-icon name="star" size="24" color="#1677FF" />
+      </view>
+      <view class="stat-num">4.9</view>
+      <view class="stat-label">用户评分</view>
+    </view>
+    
+    <view class="stat-card">
+      <view class="stat-icon">
+        <van-icon name="shield-o" size="24" color="#1677FF" />
+      </view>
+      <view class="stat-num">100%</view>
+      <view class="stat-label">全程保险</view>
+    </view>
+  </view>
+
+  <!-- 服务项目 -->
+  <view class="section">
+    <view class="section-header">
+      <view class="section-title-wrap">
+        <view class="section-title">服务项目</view>
+      </view>
+      <view class="more" bindtap="goAllServiceItem">
+        <text>查看全部</text>
+        <van-icon name="arrow" size="14" color="#828384" />
+      </view>
+    </view>
+
+    <view class="service-grid">
+      <view class="service-card">
+        <view class="service-icon-wrap blue-gradient">
+          <van-icon name="home-o" size="28" color="#FFFFFF" />
+        </view>
+        <view class="service-info">
+          <view class="service-name">居民搬家</view>
+          <view class="service-desc">专业团队 · 安全高效</view>
+        </view>
+      </view>
+
+      <view class="service-card">
+        <view class="service-icon-wrap blue-gradient">
+          <van-icon name="shop-o" size="28" color="#FFFFFF" />
+        </view>
+        <view class="service-info">
+          <view class="service-name">办公搬迁</view>
+          <view class="service-desc">设备保护 · 准时送达</view>
+        </view>
+      </view>
+
+      <view class="service-card">
+        <view class="service-icon-wrap blue-gradient">
+          <van-icon name="logistics" size="28" color="#FFFFFF" />
+        </view>
+        <view class="service-info">
+          <view class="service-name">长途搬家</view>
+          <view class="service-desc">跨城服务 · 全程保障</view>
+        </view>
+      </view>
+
+      <view class="service-card">
+        <view class="service-icon-wrap blue-gradient">
+          <van-icon name="medal-o" size="28" color="#FFFFFF" />
+        </view>
+        <view class="service-info">
+          <view class="service-name">贵重物品</view>
+          <view class="service-desc">专人看护 · 保险齐全</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="btn-wrap">
+    <van-button 
+      type="primary" 
+      block 
+      size="large" 
+      round 
+      color="linear-gradient(135deg, #5EADFF 0%, #BCDCFF 100%)"
+      custom-style="width: 100%; font-size: 16px; font-weight: 600; height: 48px;"
+      bind:click="goCreateOrder"
+    >
+      立即预约搬家
+    </van-button>
+  </view>
+</view>

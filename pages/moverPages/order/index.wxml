@@ -1,0 +1,47 @@
+<view class="page-container">
+  <van-tabs active="{{ activeTab }}" bind:change="onTabChange" color="#1989fa" title-active-color="#1989fa" sticky animated>
+    <van-tab title="待接单" name="pending"></van-tab>
+    <van-tab title="进行中" name="ongoing"></van-tab>
+    <van-tab title="已完成" name="completed"></van-tab>
+  </van-tabs>
+
+  <view class="order-list">
+    <block wx:if="{{ orderList.length > 0 }}">
+      <view class="order-card" wx:for="{{ orderList }}" wx:key="id">
+        <view class="card-header">
+          <text class="order-no">订单号: {{ item.orderNo }}</text>
+          <text class="order-status-text" style="color: #1989fa;">{{ activeTab === 0 ? '待处理' : (activeTab === 1 ? '进行中' : '已完成') }}</text>
+        </view>
+
+        <view class="card-body">
+          <view class="info-row">
+            <text class="label">预约时间：</text>
+            <text class="value">{{ item.appointmentTime }}</text>
+          </view>
+          
+          <view class="move-type">
+            <van-tag type="primary">{{item.moveType === 1 ? '同城搬家' : '跨城搬家'}}</van-tag>
+          </view>
+        </view>
+
+        <view class="card-footer">
+          <view class="price-box">
+            合计: <text class="currency">￥</text><text class="price-amount">{{ item.totalAmount }}</text>
+          </view>
+          
+          <view class="btn-group" wx:if="{{ activeTab === 0 }}">
+            <van-button size="small" plain round custom-class="btn-reject" bindtap="handleReject" data-id="{{ item.id }}">拒单</van-button>
+            <van-button size="small" round type="info" custom-class="btn-accept" bindtap="handleAccept" data-id="{{ item.id }}">接单</van-button>
+          </view>
+          <view class="btn-group" wx:else>
+            <van-button size="small" plain round bindtap="goToDetail" data-id="{{ item.id }}">查看订单</van-button>
+          </view>
+          </view>
+          </view>
+    </block>
+
+    <van-empty wx:else description="暂无相关订单" />
+  </view>
+</view>
+
+<van-toast id="van-toast" />

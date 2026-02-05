@@ -1,0 +1,30 @@
+# ===== 微信开发者工具 =====
+project.private.config.json
+project.config.json
+
+# ===== Node / 构建产物 =====
+node_modules/
+dist/
+build/
+
+# ===== 本地环境变量 =====
+.env
+.env.local
+.env.*.local
+
+# ===== 日志文件 =====
+logs/
+*.log
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 操作系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+*.tmp
+*.temp

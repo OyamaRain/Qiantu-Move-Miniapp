@@ -1,0 +1,99 @@
+<view class="page">
+
+<!-- 搬家类型 -->
+<view class="card">
+  <view class="card-title">搬家类型</view>
+  <van-radio-group value="{{moveType}}" bind:change="onMoveTypeChange" direction="horizontal">
+    <van-radio name="city">同城搬家</van-radio>
+    <van-radio name="cross">跨城搬家</van-radio>
+  </van-radio-group>
+</view>
+
+<!-- 服务项目 -->
+<view class="card">
+  <view class="card-title">服务项目</view>
+
+  <block wx:for="{{serviceList}}" wx:key="index">
+    <view class="service-row">
+      <!-- 服务项下拉 -->
+      <van-dropdown-menu>
+        <van-dropdown-item
+          value="{{item.serviceId}}"
+          options="{{serviceOptions}}"
+          bind:change="onServiceChange"
+          data-index="{{index}}"
+        />
+      </van-dropdown-menu>
+
+      <!-- 数量 -->
+      <van-stepper
+      value="{{item.count}}"
+      min="0" 
+      bind:change="onCountChange"
+      data-index="{{index}}"
+      />
+    </view>
+  </block>
+
+  <!-- 添加服务项 -->
+  <view class="add-btn" bindtap="addService">
+    <van-icon name="plus" /> 添加服务项
+  </view>
+</view>
+
+<!-- 预约时间 -->
+<view class="card">
+  <view class="card-title">预约时间</view>
+  <van-field
+    value="{{appointmentTimeText}}"
+    placeholder="请选择预约时间"
+    readonly
+    border="{{ false }}"
+    bindtap="showTimePicker" 
+  />
+</view>
+
+<van-popup
+  show="{{ showPicker }}"
+  position="bottom"
+  bind:close="onTimeCancel"
+>
+  <van-datetime-picker
+    type="datetime"
+    value="{{ currentTime }}"
+    min-date="{{ minDate }}"
+    bind:confirm="onTimeConfirm"
+    bind:cancel="onTimeCancel"
+  />
+</van-popup>
+
+<!-- 金额 -->
+<view class="card price-card">
+  <text>预估金额</text>
+  <text class="price">￥{{totalPrice}}</text>
+</view>
+
+<!-- 提交 -->
+<view class="footer">
+  <van-button
+    type="primary"
+    block
+    round
+    bindtap="submitOrder"
+  >
+    提交订单
+  </van-button>
+</view>
+
+<!-- 时间选择器 -->
+<van-popup show="{{showPicker}}" position="bottom">
+  <van-datetime-picker
+    type="datetime"
+    value="{{currentTime}}"
+    bind:confirm="onTimeConfirm"
+    bind:cancel="onTimeCancel"
+    min-date="{{minDate}}"
+  />
+</van-popup>
+
+</view>

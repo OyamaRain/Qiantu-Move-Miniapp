@@ -1,0 +1,42 @@
+<view class="page">
+  <view class="card">
+    <view class="card-title">服务评分</view>
+    <view class="rate-row">
+      <text class="label">整体满意度</text>
+      <van-rate value="{{orderScore}}" size="24" bind:change="onRateChange" />
+      <text class="rate-text">{{ orderScore > 0 ? orderScore + ' 分' : '未评分' }}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">评价内容</view>
+    <textarea class="textarea" placeholder="说说你的搬家体验吧～" maxlength="200" 
+      bindinput="onOrderInput" value="{{orderContent}}" />
+    <view class="count">{{ orderContent.length }}/200</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">师傅服务评价</view>
+    <view class="mover-box">
+      <image class="avatar" src="{{mover.avatar || '/assets/avatar-default.png'}}" />
+      <view class="mover-info">
+        <view class="name">{{ mover.name }}</view>
+        <view class="rate-row">
+          <van-rate value="{{moverScore}}" size="24" bind:change="onMoverRateChange" />
+          <text class="rate-text">{{ moverRate > 0 ? moverRate + ' 分' : '未评分' }}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">师傅评价内容</view>
+    <textarea class="textarea" placeholder="对师傅的服务还满意吗？" maxlength="200" 
+      bindinput="onMoverInput" value="{{moverContent}}" />
+    <view class="count">{{ moverContent.length }}/200</view>
+  </view>
+</view>
+
+<view class="footer">
+  <van-button type="primary" block round size="large" bind:click="submitComment">提交评价</van-button>
+</view>

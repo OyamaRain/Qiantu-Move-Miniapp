@@ -1,0 +1,21 @@
+<view class="info-container" wx:if="{{userInfo}}">
+  <view class="avatar-section">
+    <view class="avatar-wrapper">
+      <van-image
+        round
+        width="80px"
+        height="80px"
+        src="{{userInfo.avatar}}"
+      />
+    </view>
+  </view>
+
+  <view class="info-group">
+    <van-cell-group inset>
+      <van-cell title="姓名" value="{{userInfo.name}}" />
+      <van-cell title="联系电话" value="{{userInfo.phone}}" />
+      <van-cell title="身份角色" value="{{userInfo.role == 'MOVER' ? '已认证' : '未认证'}}" />
+      <van-cell title="注册时间" value="{{userInfo.createTime}}" />
+    </van-cell-group>
+  </view>
+</view>

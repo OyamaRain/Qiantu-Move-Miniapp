@@ -1,0 +1,45 @@
+page {
+  background-color: #f7f8fa;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.comment-card {
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.user-name {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.card-content {
+  margin-bottom: 20rpx;
+}
+
+.comment-text {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+.card-footer {
+  text-align: right;
+}
+
+.comment-time {
+  font-size: 24rpx;
+  color: #999;
+}

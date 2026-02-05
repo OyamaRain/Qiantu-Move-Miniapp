@@ -1,0 +1,48 @@
+<van-tabs 
+  active="{{activeTab}}" 
+  bind:change="onTabChange"
+  color="#2A92FA"           title-active-color="#2A92FA" title-inactive-color="#333"  >
+  <van-tab title="全部" />
+  <van-tab title="待服务" />
+  <van-tab title="已完成" />
+</van-tabs>
+
+<scroll-view
+    class="order-scroll"
+    scroll-y
+    enhanced
+  >
+<view class="order-list">
+  <block
+    wx:for="{{orderList}}"
+    wx:key="id"
+    wx:for-item="item"
+  >
+    <view class="order-card" bind:tap="goToDetail" data-id="{{item.id}}">
+      <van-card>
+        <view slot="title" class="title">
+        订单号：{{item.orderNo}}
+        </view>
+
+        <view slot="desc" class="desc">
+        预约时间：{{item.appointmentTime}}
+        </view>
+
+        <view slot="price" class="price">
+          ￥{{item.totalAmount}}
+        </view>
+
+        <view slot="footer" class="order-footer">
+          <text class="status status-{{item.status}}">
+            {{ statusTextMap[item.status] }}
+          </text>
+        </view>
+      </van-card>
+    </view>
+  </block>
+
+  <view wx:if="{{orderList.length === 0}}" class="empty">
+    暂无订单
+  </view>
+</view>
+</scroll-view>

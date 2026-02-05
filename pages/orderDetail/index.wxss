@@ -1,0 +1,70 @@
+.detail-container {
+  min-height: 100vh;
+  background-color: #f7f8fa;
+  padding-bottom: 120rpx;
+  
+}
+
+/* 使用更强的选择器或确保没有写错 */
+.price-red {
+  color: #ee0a24 !important; /* Vant 标准红 */
+  font-weight: bold;
+}
+
+.header-card {
+  background: #1989fa;
+  color: #fff;
+  padding: 60rpx 40rpx;
+}
+
+/* 不同状态头部的颜色区分 */
+.status-0 { background: #ee0a24; } /* 未支付-红 */
+.status-4 { background: #07c160; } /* 已完成-绿 */
+.status-5 { background: #969799; } /* 已取消-灰 */
+
+.status-title { font-size: 44rpx; font-weight: bold; }
+.order-no { font-size: 26rpx; opacity: 0.9; margin-top: 10rpx; }
+
+.card-group { margin-top: 20rpx; display: block; }
+
+.card {
+  background: #fff;
+  margin: 20rpx 32rpx;
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+
+.address-item { display: flex; align-items: center; margin-bottom: 24rpx; }
+.address-item:last-child { margin-bottom: 0; }
+
+.dot {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 20rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20rpx;
+}
+.start { background: #07c160; }
+.end { background: #ee0a24; }
+
+.address-name { font-size: 30rpx; color: #333; }
+
+.price-red { color: #ee0a24; font-weight: bold; font-size: 34rpx; }
+
+.footer-action {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 240rpx;
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 32rpx;
+  box-sizing: border-box;
+  box-shadow: 0 -2rpx 10rpx rgba(0,0,0,0.05);
+}

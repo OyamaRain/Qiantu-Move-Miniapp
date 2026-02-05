@@ -1,0 +1,53 @@
+<view class="page">
+
+<!-- Logo + 名称 -->
+<view class="header">
+  <image
+    class="logo"
+    src="/assets/QT-ICON.png"
+    mode="aspectFit"
+  />
+  <view class="name">迁途搬家</view>
+  <view class="slogan">为用户提供更省心的搬家服务</view>
+</view>
+
+<!-- 项目介绍 -->
+<view class="card">
+  <view class="card-title">项目介绍</view>
+  <view class="card-text">
+    迁途搬家是一款面向用户的预约式搬家服务平台，
+    致力于解决搬家难、价格不透明、体验不稳定的问题。
+    用户可以在线预约服务、选择服务项，并对订单和师傅进行评价，
+    整个流程清晰、可追溯。
+  </view>
+</view>
+
+<!-- 功能特点 -->
+<view class="card">
+  <view class="card-title">功能特点</view>
+  <view class="feature">• 在线预约搬家服务</view>
+  <view class="feature">• 服务项组合定价，费用更透明</view>
+  <view class="feature">• 订单全流程状态展示</view>
+  <view class="feature">• 支持对订单和搬家师傅评价</view>
+</view>
+
+<!-- 技术说明 -->
+<view class="card">
+  <view class="card-title">技术说明</view>
+  <view class="card-text">
+    本项目采用前后端分离架构，
+    前端基于微信小程序开发，
+    后端使用 Spring Boot 构建服务接口，
+    支持多角色身份与订单状态流转。
+  </view>
+</view>
+
+<!-- 底部 -->
+<view class="footer">
+  <text>当前版本 {{version}}</text>
+  <text class="copyright">
+    © 2026 迁途搬家
+  </text>
+</view>
+
+</view>

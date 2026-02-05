@@ -1,0 +1,22 @@
+<view class="comment-container">
+  <block wx:if="{{ commentList.length > 0 }}">
+    <view class="comment-card" wx:for="{{ commentList }}" wx:key="id">
+      <view class="card-header">
+        <text class="user-name">{{ item.userName }}</text>
+        <van-rate readonly value="{{ item.score }}" size="16" color="#ffd21e" void-icon="star" void-color="#eee" />
+      </view>
+      
+      <view class="card-content">
+        <text class="comment-text">{{ item.content }}</text>
+      </view>
+      
+      <view class="card-footer">
+        <text class="comment-time">{{ item.createTime }}</text>
+      </view>
+    </view>
+    
+    <van-divider contentPosition="center" wx:if="{{ isFinished }}">没有更多评价了</van-divider>
+  </block>
+
+  <van-empty wx:else description="暂无评价" />
+</view>

@@ -1,0 +1,126 @@
+.page {
+  padding: 16px;
+  padding-bottom: 120rpx;
+  background: #f7f8fa;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.rate-row {
+  display: flex;
+  align-items: center;
+}
+
+.rate-row .label {
+  width: 90px;
+  font-size: 14px;
+}
+
+.rate-text {
+  margin-left: 10px;
+  color: #ff9900;
+  font-size: 14px;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #f2f3f5;
+  font-size: 13px;
+  color: #555;
+}
+
+.tag.active {
+  background: #e6f4ff;
+  color: #1677ff;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 100px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.count {
+  text-align: right;
+  font-size: 12px;
+  color: #999;
+}
+
+.image-box {
+  display: flex;
+}
+
+.image-add {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  border: 1px dashed #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+}
+
+.plus {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.add-text {
+  font-size: 12px;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+}
+
+.mover-box {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #eee;
+  margin-right: 12px;
+}
+
+.mover-info {
+  flex: 1;
+}
+
+.mover-info .name {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+

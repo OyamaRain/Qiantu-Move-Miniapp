@@ -1,0 +1,49 @@
+<view class="page" wx:if="{{comment}}">
+
+<view class="order-no">
+  订单号：{{comment.orderNo}}
+</view>
+
+<view class="card">
+  <view class="card-title">订单评分</view>
+  <van-rate value="{{comment.orderScore}}" readonly size="20" />
+  <view class="score-text">{{comment.orderScore}}.0 分</view>
+</view>
+
+<view class="card">
+  <view class="card-title">对订单的评价:</view>
+  <view class="comment-text">
+    {{comment.orderContent || '暂无评价内容'}}
+  </view>
+</view>
+
+<view class="card">
+  <view class="card-title">师傅评分</view>
+  <view class="mover-info">
+  <image 
+    class="avatar" 
+    src="{{comment.moverAvatar || '/images/default-mover.png'}}" 
+    mode="aspectFill" 
+  />
+  <view class="mover-right">
+    <view class="mover-name">{{comment.moverName || '接单师傅'}}</view>
+    <view class="mover-score">
+      <van-rate value="{{comment.moverScore}}" readonly size="18" />
+      <text class="score-text">{{comment.moverScore}}.0 分</text>
+    </view>
+  </view>
+</view>
+</view>
+
+<view class="card">
+  <view class="card-title">对师傅的评价:</view>
+  <view class="comment-text">
+    {{comment.moverContent || '暂无评价内容'}}
+  </view>
+</view>
+
+<view class="time">
+  评价时间：{{comment.createTime}}
+</view>
+
+</view>

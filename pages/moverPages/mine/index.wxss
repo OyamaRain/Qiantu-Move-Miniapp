@@ -1,0 +1,46 @@
+page {
+  background-color: #f7f8fa;
+}
+
+.info-container {
+  padding-top: 20px;
+}
+
+/* 头像布局 */
+.avatar-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0;
+  background-color: #f7f8fa;
+  margin-bottom: 15px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  background-color: #f7f8fa;
+}
+
+.edit-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #1989fa;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #fff;
+}
+
+/* 分组边距 */
+.info-group {
+  margin-bottom: 15px;
+}
+
+/* 覆盖 Vant 内部样式以微调 */
+.van-cell {
+  padding: 15px !important;
+}
